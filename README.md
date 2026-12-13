@@ -1,98 +1,58 @@
 [![Banner](https://github.com/user-attachments/assets/73658109-e7e9-4a59-8f8e-446a44aa68d0)](https://github.com/atharvajaiswal005)
-<h1 align="center">Hi, I'm Atharva Jaiswal</h1>
-<h3 align="center">Founder @Dragomagte | We Build AI Systems That Grow Your Revenue</h3>
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=atharvajaiswal005&label=Profile%20views&color=0e75b6&style=flat" alt="atharvajaiswal005" />
-</p>
+## Hi, I'm Atharva 👋
 
-### Profile Summary
-Enthusiastic B.Tech Data Science student with a strong foundation in **machine learning**, **data analysis**, and **software development**. Experienced in optimizing neural networks and creating web applications. Passionate about applying cutting-edge AI techniques to solve real-world problems. Seeking opportunities to expand and apply technical skills in professional settings.
+**CTO at [Anfloy](https://www.anfloy.com)** · Building production RAG & AI agents
 
-### Skills
-- **Programming Languages**: Python, SQL
-- **Data Science**: Machine Learning, Neural Networks, Data Preprocessing, Data Analysis
-- **Web Development**: HTML, CSS, Tailwind, Bootstrap, Flask, PHP, Laravel
-- **Databases**: MySQL, PostgreSQL
-- **Tools**: Git, TensorFlow, Scikit-Learn, Pandas, Seaborn, OpenCV
+At Anfloy we build AI GTM engines inside B2B companies: agents for outbound, recruiting, research and RevOps that run on the client's own data and accounts.
 
-### Projects
+- 🛠️ I lead engineering: architecture, agent design, and shipping to production
+- 🚀 30+ agents shipped for clients across SaaS, recruiting, life sciences and agencies
+- 📜 4 patents filed in applied AI
+- 🤝 Anfloy x [Instantly.ai](https://instantly.ai) partnership
+- 🧩 Open-source contributor to **LiteLLM**, **LlamaIndex**, **Pydantic AI**, **HoloViz Panel** and more
+- 🐉 Previously founder of Dragomagte, building AI systems that grow revenue (2025–2026)
 
-1. **Genuine Eye - Real & Fake Image Classifier** (2024):  
-   Created a convolutional neural network (CNN) to classify real vs. fake images using a dataset of 120,000 images.  
-   - Utilized advanced data preprocessing, including image upscaling and dataset handling, for improved learning.
-   - Achieved high precision, recall, and accuracy using metrics like binary cross-entropy loss.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-atharva--jaiswal-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-jaiswal)
+[![Anfloy](https://img.shields.io/badge/Anfloy-case_studies-131210)](https://www.anfloy.com/case-studies)
 
-2. **Lyralei ヅ Discord Bot** (2023):  
-   Created a feature-rich Discord bot in Python using discord.py, enhancing server engagement through fun commands and API integrations.  
-   - Incorporated GIFs and dynamic content generation.
-   - Deployed with 24/7 uptime using Uptime Robot, with an accompanying website hosted on webhost.com.
+### Client work
 
-3. **Jaiswal Bus Services - Bus Seat Booking Web Application** (2020-2022):  
-   Developed a comprehensive seat booking platform with features like user authentication, email verification, seat selection, and fare management.  
-   - Implemented admin functionalities for managing buses, routes, cities, and fare charts.
-   - Used Laravel, PHP, and Google Charts API for dynamic sales graphs and fare calculations.
-   - Employed migrations, seeders, Eloquent models, and responsive design techniques.
+| Client | What we built | Result |
+|---|---|---|
+| **[ColdIQ](https://www.anfloy.com/case-studies/coldiq)** | A GTM company brain: agents over 8 live data sources | An $8M agency runs on it every day |
+| **[Apify](https://www.anfloy.com/case-studies/apify)** | LinkedIn buying signals to pipeline, enriched by Apify Actors | $234K qualified pipeline, 11% reply rate ([Apify blog](https://blog.apify.com/how-anfloy-turned-linkedin-signals-into-pipeline/)) |
+| **[The Voice Box](https://www.anfloy.com/case-studies/the-voice-box)** | Signal-based outbound engine, built from scratch in 5 days | 11.4% reply rate, 10 meetings from the first send |
+| **LeverX** | SEO intelligence layer on their own cloud | Daily rank tracking replaced a manual weekly pull |
+| **Occam Global** | BD engine for biotech and defense-tech search | Account research and LinkedIn-first outreach |
+| **Stone Harbor / PharmaLogics** | Signal-driven BD and recruiting agents for staffing | Hiring signals in, contacts and drafted outreach out |
+| **Pitho AI** | One AI brain that coaches and closes | Every thread mapped to 14 framework stages in real time |
 
-4. **Hydra Management System** (2020-2022):  
-   Developed an offline gym management system using MS Access, featuring complex queries, VBA automation, and robust security.  
-   - Designed interfaces for managing subscriptions, BMI, and weight reports.
-   - Automated backup processes and created an intuitive interface for non-technical users.
+Also: Sonatafy, BrainWorks, Yellow Block, Ripple, Market Better, Smart Panda Labs, GTM Agency and more. [All case studies →](https://www.anfloy.com/case-studies)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/atharva-jaiswal" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="atharva-jaiswal" height="30" width="40" />
-  </a>
-  <a href="https://kaggle.com/atharvajaiswal" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="atharvajaiswal" height="30" width="40" />
-  </a>
-  <a href="https://www.hackerrank.com/atharv_jaiswal" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="atharv_jaiswal" height="30" width="40" />
-  </a>
-  <a href="https://www.leetcode.com/atharvapj5" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="atharvapj5" height="30" width="40" />
-  </a>
-</p>
+### Open source
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> 
-  </a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-  </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> 
-  </a> 
-</p>
+20 merged pull requests across the AI tooling ecosystem:
 
-[![Atharva's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=atharvajaiswal005&theme=xcode)](https://github.com/atharvajaiswal005)
+| Project | Merged | Example |
+|---|---|---|
+| [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) | 8 | [Router: stop retrying non-retryable errors](https://github.com/BerriAI/litellm/pull/21370) |
+| [holoviz/panel](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) | 4 | [Dark theme for the JSONEditor widget](https://github.com/holoviz/panel/pull/8444) |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) | 2 | [Respect db_schema with a custom async engine](https://github.com/run-llama/llama_index/pull/20779) |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai/pull/4328) | 1 | Evals work with custom TracerProviders |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0/pull/4058) | 1 | Embeddings work behind OpenAI-compatible proxies |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use/pull/4104) | 1 | Fix a CLI startup crash |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai/pull/1761) | 1 | Link scoring when head extraction fails |
+| [panel-material-ui](https://github.com/panel-extensions/panel-material-ui/pull/588) · [langroid](https://github.com/langroid/langroid/pull/984) | 2 | ChatInterface placeholder, PyPI README |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=atharvajaiswal005&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="atharvajaiswal005" /></p>
+### Things I've built
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=atharvajaiswal005&show_icons=true&locale=en&theme=tokyonight" alt="atharvajaiswal005" /></p>
----
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=atharvajaiswal005&&theme=tokyonight" alt="atharvajaiswal005"  /></p>
+- **[anycli](https://github.com/AtharvaJaiswal005/anycli)**: one async Python interface for driving local agent CLIs (Claude Code first) on the subscription you already pay for.
+- **[panel-viz-mcp](https://github.com/AtharvaJaiswal005/panel-viz-mcp)**: interactive HoloViz charts rendered inline in AI chat apps through MCP Apps.
+- **[Stock market manipulation detection](https://github.com/AtharvaJaiswal005/Stock-Market-Manipulation-Detection-via-Tweet-Analysis)**: detecting stock market manipulation from tweets with NLP and deep learning.
+
+### Stack
+
+![Stack](https://skillicons.dev/icons?i=py,ts,fastapi,postgres,supabase,docker,vercel,cloudflare,git&theme=dark)
+
+Claude & OpenAI APIs · MCP · n8n · Apify · HubSpot, Salesforce & Bullhorn integrations
