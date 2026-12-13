@@ -9,8 +9,9 @@
 - 🧩 20 merged pull requests in **LiteLLM**, **LlamaIndex**, **Pydantic AI** and more
 - 🤝 Anfloy x [Instantly.ai](https://instantly.ai) partner
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-atharva--jaiswal-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-jaiswal)
-[![Anfloy](https://img.shields.io/badge/Anfloy-case_studies-131210)](https://www.anfloy.com/case-studies)
+[![Anfloy](https://img.shields.io/badge/anfloy.com-Website-E8590C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.anfloy.com)
+[![Case studies](https://img.shields.io/badge/Case_studies-Anfloy-131210?style=for-the-badge)](https://www.anfloy.com/case-studies)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Atharva_Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-jaiswal)
 
 ### Results
 
