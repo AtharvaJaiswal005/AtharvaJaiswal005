@@ -10,6 +10,7 @@ At Anfloy we build AI GTM engines inside B2B companies: agents for outbound, rec
 - 🚀 30+ agents shipped for clients across SaaS, recruiting, life sciences and agencies
 - 📜 4 patents filed in applied AI
 - 🤝 Anfloy x [Instantly.ai](https://instantly.ai) partnership
+- 📈 6,000+ commits and 210+ merged pull requests in the last year
 - 🧩 Open-source contributor to **LiteLLM**, **LlamaIndex**, **Pydantic AI**, **HoloViz Panel** and more
 - 🐉 Previously founder of Dragomagte, building AI systems that grow revenue (2025–2026)
 
@@ -32,7 +33,7 @@ Also: Sonatafy, BrainWorks, Yellow Block, Ripple, Market Better, Smart Panda Lab
 
 ### Open source
 
-20 merged pull requests across the AI tooling ecosystem:
+35 pull requests opened across 12 AI tooling projects, 20 merged:
 
 | Project | Merged | Example |
 |---|---|---|
@@ -44,6 +45,8 @@ Also: Sonatafy, BrainWorks, Yellow Block, Ripple, Market Better, Smart Panda Lab
 | [browser-use/browser-use](https://github.com/browser-use/browser-use/pull/4104) | 1 | Fix a CLI startup crash |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai/pull/1761) | 1 | Link scoring when head extraction fails |
 | [panel-material-ui](https://github.com/panel-extensions/panel-material-ui/pull/588) · [langroid](https://github.com/langroid/langroid/pull/984) | 2 | ChatInterface placeholder, PyPI README |
+
+Also contributed fixes to [Hugging Face sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr+author%3AAtharvaJaiswal005), [smolagents](https://github.com/huggingface/smolagents/pull/1982) and [crewAI](https://github.com/crewAIInc/crewAI/pull/4476).
 
 ### Things I've built
 
