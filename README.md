@@ -6,6 +6,7 @@
 
 - 🚀 30+ AI agents shipped to production for B2B clients
 - 📜 4 patents filed in applied AI
+- 📄 Published in Springer: detecting stock market manipulation with NLP
 - 🧩 20 merged pull requests in **LiteLLM**, **LlamaIndex**, **Pydantic AI** and more
 - 🤝 Anfloy x [Instantly.ai](https://instantly.ai) partner
 
@@ -34,6 +35,13 @@ Merged pull requests in the AI tools developers use every day:
 [![browser-use](https://img.shields.io/badge/browser--use-merged-2ea44f?style=for-the-badge)](https://github.com/browser-use/browser-use/pull/4104)
 [![crawl4ai](https://img.shields.io/badge/crawl4ai-merged-2ea44f?style=for-the-badge)](https://github.com/unclecode/crawl4ai/pull/1761)
 
+
+### Research
+
+[![Springer](https://img.shields.io/badge/Springer-Published_2026-1f6feb?style=for-the-badge&logo=springer&logoColor=white)](https://doi.org/10.1007/978-981-96-6329-3_3)
+
+**[Deciphering Deception in Stock Market Manipulation Through X Post Analysis Using NLP](https://doi.org/10.1007/978-981-96-6329-3_3)**
+Proceedings of the International Conference on Innovations in Data Science, 2026 · [Code ⭐](https://github.com/AtharvaJaiswal005/Stock-Market-Manipulation-Detection-via-Tweet-Analysis)
 
 ### Built by me
 
