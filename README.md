@@ -21,9 +21,18 @@
 
 Also built for LeverX, Occam Global, Stone Harbor, Sonatafy and BrainWorks.
 
-### Open source
+### Open source contributions
 
-[LiteLLM](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) · [HoloViz Panel](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) · [LlamaIndex](https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged) · [Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/4328) · [mem0](https://github.com/mem0ai/mem0/pull/4058) · [browser-use](https://github.com/browser-use/browser-use/pull/4104) · [crawl4ai](https://github.com/unclecode/crawl4ai/pull/1761)
+Merged pull requests in the AI tools developers use every day:
+
+[![LiteLLM](https://img.shields.io/badge/LiteLLM-8_merged-2ea44f?style=for-the-badge)](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged)
+[![HoloViz Panel](https://img.shields.io/badge/HoloViz_Panel-4_merged-2ea44f?style=for-the-badge)](https://github.com/holoviz/panel/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged)
+[![LlamaIndex](https://img.shields.io/badge/LlamaIndex-2_merged-2ea44f?style=for-the-badge)](https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3AAtharvaJaiswal005+is%3Amerged)
+[![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-merged-2ea44f?style=for-the-badge&logo=pydantic&logoColor=white)](https://github.com/pydantic/pydantic-ai/pull/4328)
+[![mem0](https://img.shields.io/badge/mem0-merged-2ea44f?style=for-the-badge)](https://github.com/mem0ai/mem0/pull/4058)
+[![browser-use](https://img.shields.io/badge/browser--use-merged-2ea44f?style=for-the-badge)](https://github.com/browser-use/browser-use/pull/4104)
+[![crawl4ai](https://img.shields.io/badge/crawl4ai-merged-2ea44f?style=for-the-badge)](https://github.com/unclecode/crawl4ai/pull/1761)
+
 
 ### Built by me
 
