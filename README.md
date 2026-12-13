@@ -40,7 +40,7 @@ Merged pull requests in the AI tools developers use every day:
 
 [![Springer](https://img.shields.io/badge/Springer-Published_2026-1f6feb?style=for-the-badge&logo=springer&logoColor=white)](https://doi.org/10.1007/978-981-96-6329-3_3)
 
-**[Deciphering Deception in Stock Market Manipulation Through X Post Analysis Using NLP](https://doi.org/10.1007/978-981-96-6329-3_3)**
+**[Deciphering Deception in Stock Market Manipulation Through X Post Analysis Using NLP](https://doi.org/10.1007/978-981-96-6329-3_3)**<br>
 Proceedings of the International Conference on Innovations in Data Science, 2026 · [Code ⭐](https://github.com/AtharvaJaiswal005/Stock-Market-Manipulation-Detection-via-Tweet-Analysis)
 
 ### Built by me
